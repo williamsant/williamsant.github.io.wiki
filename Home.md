@@ -1,1 +1,1 @@
-Welcome to the williamsant.github.io wiki!
+Welcome to the NYC QuickPrints Wiki!
